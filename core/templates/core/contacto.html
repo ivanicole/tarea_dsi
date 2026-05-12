@@ -1,0 +1,35 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- Cabecera -->
+<header class="masthead" style="background-image: url('{% static 'core/img/contact-bg.jpg' %}')">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-md-10 mx-auto">
+        <div class="site-heading">
+          <h1>Contacto</h1>
+          <span class="subheading">Asesoría</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Contenido Principal -->
+<div class="container">
+  <div class="row">
+    <div class="col-lg-8 col-md-10 mx-auto">
+      <p>Me pueden contactar mediante:</p>
+      <br>
+      <p><b>Teléfono:</b> +593 96 326 4048</p>
+      <p><b>Correo:</b> ibillota0453@utm.edu.ec</p>
+    </div>
+  </div>
+</div>
+
+<hr>
+
+{% endblock %}
